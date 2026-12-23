@@ -1,5 +1,7 @@
-# This repository holds a README and nothing else in git: the released files are attached to the releases.
+# This repository holds a README and the form for private reports and nothing else in git: the released files are attached to the releases.
 # Everything is ignored unless it is named here, so a stray "git add ." can never publish a build folder or a key.
 *
 !README.md
 !.gitignore
+!.github/
+!.github/VULNERABILITY_REPORT.yml
